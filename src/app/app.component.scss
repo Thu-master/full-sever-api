@@ -1,0 +1,34 @@
+.navbar {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); // gradient tối
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+
+  .logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #00ffe7;
+    text-shadow: 0 0 10px #00ffe7, 0 0 20px #00ffe7;
+  }
+
+  .spacer {
+    flex: 1 1 auto;
+  }
+
+  .nav-btn {
+    color: #d0d0d0;
+    font-weight: 600;
+    margin-left: 10px;
+    border-radius: 12px;
+    padding: 6px 16px;
+    transition: 0.3s;
+
+    &:hover {
+      color: #00ffe7;
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 0 10px #00ffe7, 0 0 20px #00ffe7;
+    }
+  }
+}

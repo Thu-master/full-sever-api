@@ -1,0 +1,81 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); // Gradient tối công nghệ
+  font-family: "Poppins", sans-serif;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.05); // Glassmorphism
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px;
+  width: 380px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  animation: fadeIn 1.2s ease;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #00ffe7;
+  text-shadow: 0 0 10px #00ffe7, 0 0 20px #00ffe7;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #d0d0d0;
+  margin-bottom: 30px;
+}
+
+.google-btn {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  color: white;
+  box-shadow: 0 0 10px rgba(221, 36, 118, 0.6), 0 0 20px rgba(221, 36, 118, 0.4);
+  transition: 0.3s;
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(221, 36, 118, 0.9), 0 0 40px rgba(221, 36, 118, 0.7);
+  }
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: bold;
+  background: transparent;
+  border: 1px solid #00ffe7;
+  color: #00ffe7;
+  transition: 0.3s;
+
+  &:hover {
+    background: #00ffe7;
+    color: #0f0c29;
+    box-shadow: 0 0 15px #00ffe7, 0 0 30px #00ffe7;
+  }
+}
+
+/* Hiệu ứng animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
